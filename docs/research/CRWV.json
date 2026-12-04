@@ -1,12 +1,12 @@
 {
   "ticker": "CRWV",
-  "generated_utc": "2026-12-03T14:19:41.589831+00:00",
+  "generated_utc": "2026-12-04T19:46:35.212020+00:00",
   "name": "CoreWeave, Inc.",
-  "price": 52.11000061035156,
-  "price_date": "2026-12-02",
+  "price": 48.540000915527344,
+  "price_date": "2026-12-04",
   "rating": "buy",
-  "analyst_count": 39.0,
-  "target": 112.66667,
+  "analyst_count": 40.0,
+  "target": 111.225,
   "growth": 1.682,
   "fcf": [
     -7251000000.0,
@@ -15,12 +15,12 @@
   ],
   "indicators": {
     "pe": null,
-    "forward_pe": -29.253094,
+    "forward_pe": -26.947056,
     "peg": null,
     "eps": -4.74,
-    "forward_eps": -1.78135,
-    "price_to_book": 7.172746,
-    "market_cap": 28979709952.0,
+    "forward_eps": -1.80131,
+    "price_to_book": 6.6813493,
+    "market_cap": 26994341888.0,
     "profit_margin": -0.25561002,
     "operating_margin": -0.00475,
     "roe": -0.6395,
@@ -29,6 +29,6 @@
     "earnings_growth": null,
     "dividend_yield": 0.0,
     "beta": null,
-    "price_to_sales": 2.9313889
+    "price_to_sales": 2.7305624
   }
 }
